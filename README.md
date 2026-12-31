@@ -1,11 +1,3 @@
-# GitHub profile (1 Jan 2027, v2: applied AI first)
-
-## Bio (GitHub limit 160 chars)
-
-AI Engineer · LLM agents, RAG & evals · exploring AI security · GSoC'21 @casbin · GSoC'20 @OWASP
-
-## Profile README
-
 ### Hey there! :wave:
 
 I build applied AI systems that work in production: LLM agents, RAG and the evals that prove they work, plus classical ML where it fits better.
